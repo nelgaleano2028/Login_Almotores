@@ -2,9 +2,8 @@
     <div class="dashboard-container">
         <div class="dashboard-header">
             <h1>¡Bienvenido, {{ user.name }}!</h1>
-            <button @click="handleLogout" class="logout-btn">Cerrar Sesión</button>
         </div>
-        
+
         <div class="user-info">
             <h2>Información del Usuario</h2>
             <div class="info-card">
@@ -21,6 +20,9 @@
                     <span>{{ user.email }}</span>
                 </div>
             </div>
+        </div>
+        <div style="margin-top: 40px; text-align: center;">
+            <button @click="handleLogout" class="logout-btn">Cerrar Sesión</button>
         </div>
     </div>
 </template>
@@ -110,9 +112,8 @@ export default {
 }
 
 .info-item label {
-    font-weight: 600;
+    font-weight: 700;
     color: #555;
-    min-width: 120px;
 }
 
 .info-item span {
