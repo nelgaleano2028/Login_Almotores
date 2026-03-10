@@ -60,12 +60,12 @@ export default {
     align-items: center;
     margin-bottom: 40px;
     padding-bottom: 20px;
-    border-bottom: 2px solid #42b883;
+    border-bottom: 2px solid #0e1210;
 }
 
 .dashboard-header h1 {
     margin: 0;
-    color: #42b883;
+    color: #114129;
     font-size: 28px;
 }
 
@@ -89,7 +89,7 @@ export default {
 }
 
 .user-info h2 {
-    color: #ffffff;
+    color: #000000;
     margin-bottom: 20px;
 }
 

@@ -62,6 +62,7 @@ export default {
     font-family: Avenir, Helvetica, Arial, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    color: #ffffff;
+    color: #000000;
+    background-color: rgba(199, 193, 193, 0.3);
 }
 </style>

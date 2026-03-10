@@ -101,7 +101,7 @@ input {
 button {
     width: 100%;
     padding: 10px;
-    background-color: #42b883;
+    background-color: #00aeff;
     color: white;
     border: none;
     border-radius: 4px;
@@ -110,8 +110,12 @@ button {
 }
 
 .back-button {
-    background-color: #f0f0f0;
-    color: #333;
+    background-color: #00aeff;
+    color: #ffffff;
+}
+
+button:hover:not(:disabled) {
+    background-color: #314047
 }
 
 button:disabled {

@@ -80,7 +80,7 @@ export default {
     max-width: 300px;
     margin: 20px auto;
     padding: 40px;
-    border: 2px solid #ddd;
+    border: 2px solid #000000;
     border-radius: 8px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
@@ -97,14 +97,14 @@ label {
 input {
     width: 100%;
     padding: 8px;
-    border: 1px solid #ddd;
+    border: 1px solid #000000;
     border-radius: 4px;
 }
 
 button {
     width: 100%;
     padding: 10px;
-    background-color: #42b883;
+    background-color: #00aeff;
     color: white;
     border: none;
     border-radius: 4px;
@@ -112,7 +112,7 @@ button {
 }
 
 button:hover:not(:disabled) {
-    background-color: #369870;
+    background-color: #314047
 }
 
 button:disabled {
@@ -122,7 +122,7 @@ button:disabled {
 
 .register-button {
     background-color: transparent;
-    color: #42b883;
+    color: #314047;
     border: none;
     cursor: pointer;
     text-decoration: underline;
